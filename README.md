@@ -12,6 +12,7 @@ repository itself holds only this description.
 | `moonrivermasters-obs` | `moonrivermasters.obs.db3` | opening book, OOBS (SQLite, with win/draw/loss) | 9.8 MB | 1.1 MB |
 | `felicity-xq-1-0` | `felicity-xq-1-0.zip` | Felicity endgame tablebases, one attacker (§4) | 55.9 MB | (zip) |
 | `felicity-xq-1-1` | `felicity-xq-1-1-part01.zip` … `part13.zip` | Felicity endgame tablebases, one attacker on each side (§4.1) | 20.50 GB | (13 zips) |
+| `felicity-xq-2-0` | `felicity-xq-2-0-part01.zip` … `part14.zip` | Felicity endgame tablebases, two attackers on one side (§4.2) | 25.25 GB | (14 zips) |
 
 The database and the books are compressed with 7-Zip (LZMA2). Unpack them with 7-Zip, `7z x <file>.7z`, or the
 Windows 11 Explorer. **MoonRiver** downloads, unpacks and adds all of them from *Tools › Download*
@@ -171,6 +172,20 @@ oobs-xq -export -in moonrivermasters.obs.db3 -out mm-start.epd -plytake 12 -plyd
 | `felicity-xq-1-1-part11.zip` | `4577d4ed34054ce281ef69d0067407c058fd18e386c37b7a75259f0421165585` |
 | `felicity-xq-1-1-part12.zip` | `f60a4965c66d28e9983d50c8238301d482ce6a8e9c68e66054e73a44ccc34991` |
 | `felicity-xq-1-1-part13.zip` | `dcf0304f3f0c4d2bd896a9de4cbb5be80cb9f2d091d50794bc3bf74a79ef9a64` |
+| `felicity-xq-2-0-part01.zip` | `8a737361dd7ac797531f7374caa91d5cadc175e57a2564327f7ec498dc21b0c5` |
+| `felicity-xq-2-0-part02.zip` | `3564f298aefdfb2ebc1cd6adfb6e2a33f138c4a5cba2047e6129dfc11722f5e5` |
+| `felicity-xq-2-0-part03.zip` | `8a7b7ae09e6ddadc543f4798b7e41bc2747420532421cb51da061d85ea704978` |
+| `felicity-xq-2-0-part04.zip` | `09106f3febcb321e1d9c8d88ed5a9effcb6e6e04e5195ce416d141b948ba9688` |
+| `felicity-xq-2-0-part05.zip` | `ed55ecd42e1fc4acc1b413dbddd672d296c9b8a6149d78fedc5122b0f9283daf` |
+| `felicity-xq-2-0-part06.zip` | `d1170c2b54eebb170be1b5e39559cf8e99ef269b57c65048bfe63d9cb27ce30e` |
+| `felicity-xq-2-0-part07.zip` | `b4b282321145ebc67e2d33b670a74879581f1805ff0ce5cb51c2c5034c39c7ed` |
+| `felicity-xq-2-0-part08.zip` | `90775b0c7e0c6c9c02e79045481c5b04711a0d5085311d8ab4486720c8c3d420` |
+| `felicity-xq-2-0-part09.zip` | `06b17681aa845cad41a3c33c3ecd39c4b43276e4c2d07d06df1ec05a6f917b3c` |
+| `felicity-xq-2-0-part10.zip` | `35cd9ed5431ab383dca2d196a01e26cc0ab209acc127be74241c9b6ddf4c57cf` |
+| `felicity-xq-2-0-part11.zip` | `985aaf4920cc027168ff7b4bf670be1a0b54f2355941f96530e640faf484a5f4` |
+| `felicity-xq-2-0-part12.zip` | `b8eb7b09817232db5867314e8db235c6e5687dd6230ec859e005789d5a924c87` |
+| `felicity-xq-2-0-part13.zip` | `29147f1d47d989122cfa5b9aeb1ed9776f231f3bca8a45fcf3ba9951034da7a3` |
+| `felicity-xq-2-0-part14.zip` | `6122a16af81bff7daa013ead765ae2cc9071b79a704ff8b810ee31a1edb8950e` |
 
 ## 4. Felicity endgame tablebases, one attacker: `felicity-xq-1-0.zip`
 
@@ -225,6 +240,28 @@ Checked before publishing, against the full set of both sides: both sides to mov
 unpacked with Windows' `tar`: 666 checksums good. Details: FelicityEGTBBK `docs/XqCutRepack.md` §7.
 
 Made with `tools/felicity/makezip11.py` of this repository.
+
+### 4.2 Two attackers on one side: `felicity-xq-2-0-part01.zip` … `part14.zip`
+
+**Every endgame with two attackers on one side** (two of Rook, Cannon, Horse, Pawn) against a side with no attacker,
+and any advisors and elephants on both sides: **810 endgames**, DTM, 25.25 GB of tables in 14 stored zips of at most
+1.9 GB.
+
+- **One side to move kept**, as in 1-0: only `NAME.w.fexq`, 18.8 % of the full set of both sides (134.2 GB).
+  Black-to-move positions are answered by a one-ply search over the Red-to-move children. That is always exact here:
+  the side without an attacker can never give a perpetual check or chase, so there is no exception table.
+- All 14 zips unpack into `felicity-xq/2-0/`, beside `felicity-xq/1-0/`. **The 1-0 set is needed too**: a capture
+  of one attacker leads into a 1-0 endgame.
+- **MoonRiver:** *Tools › Download › Felicity* has one row per zip.
+- Each file carries its own checksum (header bytes 112-127); `SHA256SUMS.txt` lists every zip and every file inside
+  them.
+
+Checked before publishing, against the full set of both sides: both sides to move at every 97th index
+(4,127,668,957 positions), and at every 997th index every move's score too (401,574,691 positions,
+5,439,688,483 move scores): **0 mismatches**; 500 random positions per endgame: 0 mismatches. All 14 zips unpacked
+with Windows' `tar`: 810 checksums good. Details: FelicityEGTBBK `docs/XqCutRepack.md` §8.
+
+Made with `tools/felicity/makezipparts.py` of this repository.
 
 ## 5. Licence
 
