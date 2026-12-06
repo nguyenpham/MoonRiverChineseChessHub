@@ -205,8 +205,8 @@ perpetual-check and perpetual-chase rules. 55,894,303 bytes of tables, one zip o
 - **MoonRiver:** *Tools › Download › Felicity* downloads, unpacks and adds it (Settings › Books & EGTBs) in one
   click.
 - Format: signature 556683, LZMA, 4 KB blocks, piece order in the header. Read by the Felicity prober of
-  2026-10-19 or later (the one in MoonRiver and Banksia); **older probers refuse these files**, including the
-  one of the public `nguyenpham/FelicityEgtb`.
+  2026-10-19 or later: [Felicity EGTB 1.0](https://github.com/nguyenpham/FelicityEgtb) (`src/fegtb`) and the one
+  in MoonRiver and Banksia. **Older probers refuse these files**, including the 2024 FelicityEgtb code.
 - Each file carries its own checksum in the header (bytes 112-127), so it can be checked on its own;
   `SHA256SUMS.txt` lists the zip and every file inside it.
 
@@ -228,9 +228,10 @@ elephants: **666 endgames**, DTM with the perpetual rules, 20.50 GB of tables in
 - All 13 zips unpack into `felicity-xq/1-1/`, beside `felicity-xq/1-0/`. **The 1-0 set is needed too**: a
   capture of one attacker leads into a 1-0 endgame.
 - **MoonRiver:** *Tools › Download › Felicity* has one row per zip.
-- Exact answers need a prober with exception-table support (MoonRiver and Banksia built from 2026-11-30 on).
+- Exact answers need a prober with exception-table support: [Felicity EGTB 1.0](https://github.com/nguyenpham/FelicityEgtb)
+  (`src/fegtb`), MoonRiver and Banksia built from 2026-11-30 on.
   Older 556683 probers read the files but not the table: right results, but some Black-to-move positions in
-  perpetual cycles get a different value. The public `nguyenpham/FelicityEgtb` refuses these files.
+  perpetual cycles get a different value. The 2024 FelicityEgtb code refuses these files.
 - Each file carries its own checksum (header bytes 112-127, the whole file including the table);
   `SHA256SUMS.txt` lists every zip and every file inside them.
 
