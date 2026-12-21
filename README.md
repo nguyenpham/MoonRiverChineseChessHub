@@ -14,10 +14,12 @@ repository itself holds only this description.
 | `felicity-xq-1-1` | `felicity-xq-1-1-part01.zip` … `part13.zip` | Felicity endgame tablebases, one attacker on each side (§4.1) | 20.50 GB | (13 zips) |
 | `felicity-xq-2-0` | `felicity-xq-2-0-part01.zip` … `part14.zip` | Felicity endgame tablebases, two attackers on one side (§4.2) | 25.25 GB | (14 zips) |
 | `pikafish-2026-09-06` | `Pikafish.2026-09-06.7z` | Pikafish, the official release, unchanged (§6) | 73.4 MB | 53.6 MB |
-| `xiangqi-elite-db` | `xiangqi-elite.ocgdb.db3` | game database, 18,226 games of the strongest players (§6) | 4.9 MB | 2.9 MB (zip) |
-| `jieqi-elite-db` | `jieqi-elite.ocgdb.db3` | jieqi game database, 15,364 games, both players ≥ 2300 (§6) | 4.1 MB | 2.5 MB (zip) |
-| `xiangqi-puzzles-db` | `xiangqi-puzzles.epd.db3` | 14,476 xiangqi mates (§6) | 1.3 MB | 444 KB (zip) |
-| `jieqi-puzzles-db` | `jieqi-puzzles.epd.db3` | 347 jieqi puzzles (§6) | 86 KB | 24 KB (zip) |
+| `moonriverelite-db` | `moonriverelite.ocgdb.db3` | game database, 18,226 games of the strongest players (§6) | 4.9 MB | 2.9 MB (zip) |
+| `tangerine-db` | `tangerine.ocgdb.db3` | game database, the 35 games of *Secret in the Tangerine* (橘中秘) (§6) | 49 KB | 3 KB (zip) |
+| `moonriverpuzzle-db` | `moonriverpuzzle.epd.db3` | 14,476 xiangqi mates (§6) | 1.3 MB | 444 KB (zip) |
+| `jieqicxq-elite-db` | `jieqicxq-elite.ocgdb.db3` | jieqi game database, 15,364 Club Xiangqi games, both players ≥ 2300 (§6) | 4.1 MB | 2.5 MB (zip) |
+| `jieqicxqmaster2026-db` | `jieqicxqmaster2026.ocgdb.db3` | jieqi game database, 74,810 Club Xiangqi games 2022–2026, both players above 2000 (§7) | 18.4 MB | 10.7 MB (zip) |
+| `jieqi-puzzle-1-12` | `jieqi-puzzle-1-12.epd.db3`, `jieqi-puzzle-1-12.epd` | 347 jieqi puzzles, as a database and as EPD text (§6) | 86 KB, 46 KB | 24 KB (zip), 46 KB |
 | `xao-books` | `xao1.epd`, `xao2.epd` | xiangqi anti-draw start positions for tournaments (§6) | 1.8 MB, 379 KB | 353 KB, 80 KB (zip) |
 | `jieqi-openings` | `jieqi-openings.epd` | 17,850 jieqi start positions for tournaments (§6) | 1.2 MB | 121 KB (zip) |
 
@@ -196,10 +198,13 @@ oobs-xq -export -in moonrivermasters.obs.db3 -out mm-start.epd -plytake 12 -plyd
 | `felicity-xq-2-0-part13.zip` | `29147f1d47d989122cfa5b9aeb1ed9776f231f3bca8a45fcf3ba9951034da7a3` |
 | `felicity-xq-2-0-part14.zip` | `6122a16af81bff7daa013ead765ae2cc9071b79a704ff8b810ee31a1edb8950e` |
 | `Pikafish.2026-09-06.7z` | `41952bbfe2520faceb5902c69e6ab4845cc999841d2b49a95cc1be7867a25e5b` |
-| `xiangqi-elite.ocgdb.db3.zip` | `58b243de13e2a8a885f048e52e697aa71a818d245fea33590458ca8a999dfa27` |
-| `jieqi-elite.ocgdb.db3.zip` | `2cbb77fd6c822ace385099e4090eba95bbd88c6177d05b74b381db63f4babb9e` |
-| `xiangqi-puzzles.epd.db3.zip` | `42861a80733c26ca83313ad2aa03c2ae660e82065abadc0bdbe81e62b1c4d39a` |
-| `jieqi-puzzles.epd.db3.zip` | `bd937414e399e549c62cd99f9b3add9b0391ee024674d765088ef49e8a94e9b5` |
+| `moonriverelite.ocgdb.db3.zip` | `e78b84b66abaf8adeec0ee2962390bc93f31a6e24defe2cca6778a87af7caf2d` |
+| `tangerine.ocgdb.db3.zip` | `b2583f6dfd9ce63285a6409743a6e9864ffd518e31807e1b3c8ed1727cab125a` |
+| `moonriverpuzzle.epd.db3.zip` | `3f1af6ea2ee4d8708f1446554a31d8413a72dfbe7e72c02a6f2533b4714b1f68` |
+| `jieqicxq-elite.ocgdb.db3.zip` | `253914fe3c2dbb1c17ff875a06337ea147fe0edf77060ea263c1ce0159985be2` |
+| `jieqicxqmaster2026.ocgdb.db3.zip` | `48d207b123e54e790a2c4940605e0dea2ebab8b79b924a40626046d45bfae4d8` |
+| `jieqi-puzzle-1-12.epd.db3.zip` | `b2f4057fd2d04e22ae47f1805e68531598d1b966ff8060bc8c698e70f8358eed` |
+| `jieqi-puzzle-1-12.epd` | `b28ec995903a4575b2de4f1b0f3f63d8585aad3460db6efb6bf91c566f0131fd` |
 | `xao1.epd.zip` | `83fe129120c5ea18caa58745bd0ab0f9bda46cf6af5559fd6c3f9c0e47c8094d` |
 | `xao2.epd.zip` | `ecb147e6686477bc10c857b5c89fc3a69d9f6314fbf1b90d2b91a5bff6b480a3` |
 | `jieqi-openings.epd.zip` | `4e0702b8a5dc66e70bfbf46e85d2d010c0639434cd12d7781ea2ecf7643b3a17` |
@@ -293,11 +298,21 @@ back (to a user who removed them, or has an older copy). Each zip holds the one 
 | file | bytes | SHA-256 | what |
 |---|---:|---|---|
 | `Pikafish.2026-09-06.7z` | 53,603,424 | as §3 | the official [Pikafish-2026-09-06](https://github.com/official-pikafish/Pikafish/releases/tag/Pikafish-2026-09-06) asset, byte for byte: programs for Windows, Linux, macOS (universal), Android, the network `pikafish.nnue`. **GPL-3.0** (`Copying.txt` in the archive; sources at that tag) |
-| `xiangqi-elite.ocgdb.db3` | 4,894,720 | `867559cf0bbe8e2bed8616550490235c455fa1b70e1889b7c97412b25168d769` | 18,226 games from the MoonRiver Masters database (§1), 1954–2022, ≥ 40 plies: the 113 strongest players, rated from their own results (Bradley-Terry over the players with ≥ 30 games) |
-| `jieqi-elite.ocgdb.db3` | 4,108,288 | `628433aa42e4fb9f4f2c04134379d8145995f9fce68ceb6b410cd11102824e09` | 15,364 jieqi games, both players rated ≥ 2300, ≥ 40 plies |
-| `xiangqi-puzzles.epd.db3` | 1,253,376 | `6efeac7988408d0fe18b73738cb3b676b0310702aa1cb1978deb003aa31be0d2` | 14,476 mates (EPD in SQLite, opcode `dm`) |
-| `jieqi-puzzles.epd.db3` | 86,016 | `501782b40832a210004860a69073d6a328045e8e2ce52f209b6295f54593a186` | 347 jieqi puzzles, mate in 2–7 |
+| `moonriverelite.ocgdb.db3` | 4,894,720 | `867559cf0bbe8e2bed8616550490235c455fa1b70e1889b7c97412b25168d769` | 18,226 games from the MoonRiver Masters database (§1), 1954–2022, ≥ 40 plies: the 113 strongest players, rated from their own results (Bradley-Terry over the players with ≥ 30 games) |
+| `tangerine.ocgdb.db3` | 49,152 | `e46c370f21c464c2936c32e6763e64d36516a68cfbd90cbad5bdc9203d752232` | the 35 games of the classic manual *Secret in the Tangerine* (橘中秘) |
+| `moonriverpuzzle.epd.db3` | 1,253,376 | `6efeac7988408d0fe18b73738cb3b676b0310702aa1cb1978deb003aa31be0d2` | 14,476 mates (EPD in SQLite, opcode `dm`) |
+| `jieqicxq-elite.ocgdb.db3` | 4,108,288 | `628433aa42e4fb9f4f2c04134379d8145995f9fce68ceb6b410cd11102824e09` | 15,364 Club Xiangqi jieqi games, both players rated ≥ 2300, ≥ 40 plies |
+| `jieqi-puzzle-1-12.epd.db3` | 86,016 | `501782b40832a210004860a69073d6a328045e8e2ce52f209b6295f54593a186` | 347 jieqi puzzles, mate in 2–7 (the release also has them as EPD text, `jieqi-puzzle-1-12.epd`, 45,631 bytes) |
 | `xao1.epd`, `xao2.epd` | 1,752,603, 379,100 | `2edf4a2e…f764`, `36306b51…e3` | XAO (Xiangqi Anti-draw Openings): 7,160 and 1,085 start positions on which strong engines draw less |
 | `jieqi-openings.epd` | 1,191,094 | `d3e55ce1aa0980ede9c4a0de5567a1f23eaa27be88d92632e5594a6fdfd8acaf` | 17,850 jieqi positions after 5–8 moves of real games |
 
-Published 2026-12-21.
+Published 2026-12-21. Renamed 2026-12-22 (`xiangqi-elite` → `moonriverelite`, `jieqi-elite` → `jieqicxq-elite`,
+`xiangqi-puzzles` → `moonriverpuzzle`, `jieqi-puzzles` → `jieqi-puzzle-1-12`; same files; the old releases were
+deleted) and `tangerine.ocgdb.db3` added.
+
+## 7. Jieqi CXQ Master 2026: `jieqicxqmaster2026.ocgdb.db3`
+
+**74,810 jieqi games** from Club Xiangqi, 2022-04-30 to 2026-12-18, where **both players are rated above 2000**
+(805 players), taken from all 150,931 Club Xiangqi jieqi games collected 2022–2026. OCGDB (SQLite), 18,382,848
+bytes, SHA-256 `533b640b2e20b87d4e9e68deb397cf4d57e186fa13561ee43587e9624ded2151`. Not in MoonRiver's packages
+(too big for them); MoonRiver's *Tools › Download*, Game databases tab. Published 2026-12-22.
