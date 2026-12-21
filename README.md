@@ -13,10 +13,19 @@ repository itself holds only this description.
 | `felicity-xq-1-0` | `felicity-xq-1-0.zip` | Felicity endgame tablebases, one attacker (§4) | 55.9 MB | (zip) |
 | `felicity-xq-1-1` | `felicity-xq-1-1-part01.zip` … `part13.zip` | Felicity endgame tablebases, one attacker on each side (§4.1) | 20.50 GB | (13 zips) |
 | `felicity-xq-2-0` | `felicity-xq-2-0-part01.zip` … `part14.zip` | Felicity endgame tablebases, two attackers on one side (§4.2) | 25.25 GB | (14 zips) |
+| `pikafish-2026-09-06` | `Pikafish.2026-09-06.7z` | Pikafish, the official release, unchanged (§6) | 73.4 MB | 53.6 MB |
+| `xiangqi-elite-db` | `xiangqi-elite.ocgdb.db3` | game database, 18,226 games of the strongest players (§6) | 4.9 MB | 2.9 MB (zip) |
+| `jieqi-elite-db` | `jieqi-elite.ocgdb.db3` | jieqi game database, 15,364 games, both players ≥ 2300 (§6) | 4.1 MB | 2.5 MB (zip) |
+| `xiangqi-puzzles-db` | `xiangqi-puzzles.epd.db3` | 14,476 xiangqi mates (§6) | 1.3 MB | 444 KB (zip) |
+| `jieqi-puzzles-db` | `jieqi-puzzles.epd.db3` | 347 jieqi puzzles (§6) | 86 KB | 24 KB (zip) |
+| `xao-books` | `xao1.epd`, `xao2.epd` | xiangqi anti-draw start positions for tournaments (§6) | 1.8 MB, 379 KB | 353 KB, 80 KB (zip) |
+| `jieqi-openings` | `jieqi-openings.epd` | 17,850 jieqi start positions for tournaments (§6) | 1.2 MB | 121 KB (zip) |
 
 The database and the books are compressed with 7-Zip (LZMA2). Unpack them with 7-Zip, `7z x <file>.7z`, or the
 Windows 11 Explorer. **MoonRiver** downloads, unpacks and adds all of them from *Tools › Download*
-(Game databases, Opening books, Felicity).
+(Engines, Game databases, Opening books, Felicity), from GitHub first and from the mirror
+[TonyPham2026/MoonRiverChineseChessHub](https://huggingface.co/datasets/TonyPham2026/MoonRiverChineseChessHub)
+on Hugging Face if GitHub fails.
 
 ---
 
@@ -186,6 +195,14 @@ oobs-xq -export -in moonrivermasters.obs.db3 -out mm-start.epd -plytake 12 -plyd
 | `felicity-xq-2-0-part12.zip` | `b8eb7b09817232db5867314e8db235c6e5687dd6230ec859e005789d5a924c87` |
 | `felicity-xq-2-0-part13.zip` | `29147f1d47d989122cfa5b9aeb1ed9776f231f3bca8a45fcf3ba9951034da7a3` |
 | `felicity-xq-2-0-part14.zip` | `6122a16af81bff7daa013ead765ae2cc9071b79a704ff8b810ee31a1edb8950e` |
+| `Pikafish.2026-09-06.7z` | `41952bbfe2520faceb5902c69e6ab4845cc999841d2b49a95cc1be7867a25e5b` |
+| `xiangqi-elite.ocgdb.db3.zip` | `58b243de13e2a8a885f048e52e697aa71a818d245fea33590458ca8a999dfa27` |
+| `jieqi-elite.ocgdb.db3.zip` | `2cbb77fd6c822ace385099e4090eba95bbd88c6177d05b74b381db63f4babb9e` |
+| `xiangqi-puzzles.epd.db3.zip` | `42861a80733c26ca83313ad2aa03c2ae660e82065abadc0bdbe81e62b1c4d39a` |
+| `jieqi-puzzles.epd.db3.zip` | `bd937414e399e549c62cd99f9b3add9b0391ee024674d765088ef49e8a94e9b5` |
+| `xao1.epd.zip` | `83fe129120c5ea18caa58745bd0ab0f9bda46cf6af5559fd6c3f9c0e47c8094d` |
+| `xao2.epd.zip` | `ecb147e6686477bc10c857b5c89fc3a69d9f6314fbf1b90d2b91a5bff6b480a3` |
+| `jieqi-openings.epd.zip` | `4e0702b8a5dc66e70bfbf46e85d2d010c0639434cd12d7781ea2ecf7643b3a17` |
 
 ## 4. Felicity endgame tablebases, one attacker: `felicity-xq-1-0.zip`
 
@@ -267,3 +284,20 @@ Made with `tools/felicity/makezipparts.py` of this repository.
 ## 5. Licence
 
 The data is free to use. The repository is under the MIT licence ([LICENSE](LICENSE)).
+
+## 6. What MoonRiver's packages bring
+
+The engine and the data that come with MoonRiver, kept here too so MoonRiver's *Tools › Download* can give them
+back (to a user who removed them, or has an older copy). Each zip holds the one file, no folder.
+
+| file | bytes | SHA-256 | what |
+|---|---:|---|---|
+| `Pikafish.2026-09-06.7z` | 53,603,424 | as §3 | the official [Pikafish-2026-09-06](https://github.com/official-pikafish/Pikafish/releases/tag/Pikafish-2026-09-06) asset, byte for byte: programs for Windows, Linux, macOS (universal), Android, the network `pikafish.nnue`. **GPL-3.0** (`Copying.txt` in the archive; sources at that tag) |
+| `xiangqi-elite.ocgdb.db3` | 4,894,720 | `867559cf0bbe8e2bed8616550490235c455fa1b70e1889b7c97412b25168d769` | 18,226 games from the MoonRiver Masters database (§1), 1954–2022, ≥ 40 plies: the 113 strongest players, rated from their own results (Bradley-Terry over the players with ≥ 30 games) |
+| `jieqi-elite.ocgdb.db3` | 4,108,288 | `628433aa42e4fb9f4f2c04134379d8145995f9fce68ceb6b410cd11102824e09` | 15,364 jieqi games, both players rated ≥ 2300, ≥ 40 plies |
+| `xiangqi-puzzles.epd.db3` | 1,253,376 | `6efeac7988408d0fe18b73738cb3b676b0310702aa1cb1978deb003aa31be0d2` | 14,476 mates (EPD in SQLite, opcode `dm`) |
+| `jieqi-puzzles.epd.db3` | 86,016 | `501782b40832a210004860a69073d6a328045e8e2ce52f209b6295f54593a186` | 347 jieqi puzzles, mate in 2–7 |
+| `xao1.epd`, `xao2.epd` | 1,752,603, 379,100 | `2edf4a2e…f764`, `36306b51…e3` | XAO (Xiangqi Anti-draw Openings): 7,160 and 1,085 start positions on which strong engines draw less |
+| `jieqi-openings.epd` | 1,191,094 | `d3e55ce1aa0980ede9c4a0de5567a1f23eaa27be88d92632e5594a6fdfd8acaf` | 17,850 jieqi positions after 5–8 moves of real games |
+
+Published 2026-12-21.
